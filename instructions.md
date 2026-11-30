@@ -6,6 +6,16 @@
 > request back into this repository. An AI reviewer will check your PR against `rubric.md` and
 > leave feedback directly on the PR. See `README.md` for the full workflow.
 
+## Core path
+
+1. Complete **Step 1: Setup and Data Preparation**.
+2. Complete **Step 2: Generate Embeddings and Initial Retrieval**.
+3. Complete **Step 5: Add Metadata Filtering**.
+4. Complete **Step 6: Complete RAG Pipeline with Reranking**.
+5. Complete **Step 7: Evaluate Performance**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
+
 ## Learning Goal
 
 You will build or evaluate one Relevance Scoring and Rerankers for Trustworthy AI & EU AI Act path and prove the answer is grounded in inspectable evidence.
@@ -22,6 +32,9 @@ Submit one `lab_proof.md` with the code or workflow, one query, retrieved or too
 
 ## Pseudocode
 
+<details>
+<summary>Show code for this step (text)</summary>
+
 ```text
 INPUT: source documents, tool result, or user query
 DECIDE: retrieval, tool, agent, or guardrail path
@@ -30,9 +43,14 @@ VERIFY: inspect evidence that supports the answer
 EXPLAIN: identify one grounding risk or failure mode
 ```
 
+</details>
+
 ## Prompt Discipline
 
 Use AI for review, debugging, or critique. Do not ask it to produce the final artifact or final answer.
+
+<details>
+<summary>Show code for this step (text)</summary>
 
 ```text
 Role: Retrieval or agent reviewer
@@ -43,6 +61,8 @@ Output format: three grounding risks, two trace checks, and one simplification.
 Verification: Name the evidence that ties the answer to the source.
 ```
 
+</details>
+
 ## Build
 
 ## Step-by-Step Instructions
@@ -51,7 +71,6 @@ Verification: Name the evidence that ties the answer to the source.
 
 Do: Set up your environment and prepare documents with metadata.
 
-Do:
 1. Create a new notebook: `relevance_scoring_rerankers.ipynb`
 2. Load Trustworthy AI podcast transcripts and EU AI Act PDF
 3. Chunk documents with metadata (source type, section, etc.)
@@ -69,7 +88,6 @@ Do: Set up basic vector search as baseline. Refer to yesterday's lab and the lec
 
 Do: Add relevance scoring using LLM to evaluate chunk relevance.
 
-Do:
 1. Use LLM (i.e. chatgpt with a prompt) to score each retrieved chunk's relevance to the query
 2. Combine similarity score with relevance score
 3. Reorder results based on combined score
@@ -80,7 +98,6 @@ Do:
 
 Do: Use a dedicated reranker model for better performance.
 
-Do:
 1. Use Cohere Rerank API or sentence-transformers cross-encoder
 2. Rerank initial retrieval results
 3. Compare with relevance scoring approach
@@ -109,6 +126,10 @@ Do: Compare retrieval quality with and without reranking. For this part, you wil
 
 ## Submission Guidelines
 
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
 
 ## Extension Activities (Optional)
 
@@ -159,3 +180,41 @@ Before you submit:
 
 - Add one targeted improvement: better chunking, reranking, a guardrail, a trace view, or a failure-case test.
 - Create a small demo UI with vibecoding only if it helps inspect sources and answers. Deploy only if it can run safely without exposed secrets.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.

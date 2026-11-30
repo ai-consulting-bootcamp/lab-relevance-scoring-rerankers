@@ -1,7 +1,5 @@
 # First match ≠ right match
 
-**Track:** Module 3 — RAG, LangChain, agents · **When:** Week 4, Day 4 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files
