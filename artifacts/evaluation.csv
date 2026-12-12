@@ -1,0 +1,4 @@
+query,baseline_hit@3,reranked_hit@3,top_baseline,top_reranked
+What are the four ethical principles of trustworthy AI?,1,1,podcast-007,podcast-007
+What is data poisoning?,1,1,podcast-035,podcast-035
+Why should AI systems be auditable?,1,1,podcast-040,podcast-040
