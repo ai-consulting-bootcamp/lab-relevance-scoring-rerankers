@@ -1,0 +1,62 @@
+{
+  "query": "What are the four ethical principles of trustworthy AI?",
+  "answer": "The four principles named in the retrieved evidence are respect for human autonomy, prevention of harm, fairness, and explicability. The evidence also says that tensions between principles should be acknowledged and reasoned about rather than hidden.",
+  "evidence": [
+    {
+      "chunk_id": "podcast-007",
+      "source_ref": "data/podcast_transcript.txt#chunk-007",
+      "section": "principles",
+      "score": 0.2658799719501772,
+      "excerpt": "We aren't just talking philosophy here. We're looking at how you take an abstract concept like fairness and turn it into, I don't know, Python code. We've got three pillars, four principles, and seven concrete requirements to get through. And a checklist that every developer should probably have tattooed on their arm. Okay, let's start with the big picture. The source material defines trustworthy AI as having three components."
+    },
+    {
+      "chunk_id": "podcast-021",
+      "source_ref": "data/podcast_transcript.txt#chunk-021",
+      "section": "principles",
+      "score": 0.09660437691938493,
+      "excerpt": "It means avoiding unfair bias and discrimination. Basically, ensuring the AI doesn't work perfectly for one group of people while ruining the lives of another. And finally, principle four. Explicability. The black box problem. If an algorithm affects your life, decides your credit, your job, whatever, you have the right to know how it made that decision."
+    },
+    {
+      "chunk_id": "podcast-042",
+      "source_ref": "data/podcast_transcript.txt#chunk-042",
+      "section": "principles",
+      "score": 0.08571428571428573,
+      "excerpt": "Completely. Requirement five, diversity, non-discrimination, and fairness. We know about bias in data, but the document suggests a solution that isn't about code at all. It's about team composition. This is so critical. If your development team is five guys from the same university who all grew up in the same demographic, they are going to have the same blind spots."
+    },
+    {
+      "chunk_id": "podcast-018",
+      "source_ref": "data/podcast_transcript.txt#chunk-018",
+      "section": "principles",
+      "score": 0.0550306443742403,
+      "excerpt": "Principle one. Respect for human autonomy. This means humans stay in the driver's seat. AI shouldn't hurt us or condition us or manipulate us. It shouldn't deceive you into clicking something you wouldn't otherwise choose. It's about preserving our self-determination."
+    },
+    {
+      "chunk_id": "podcast-058",
+      "source_ref": "data/podcast_transcript.txt#chunk-058",
+      "section": "principles",
+      "score": 0.042857142857142864,
+      "excerpt": "And the document is incredibly firm on this. It says raiding humans on their behavior to deny them services or rights endangers human autonomy. It's fundamentally anti-democratic. Another major red flag is law W.S. legal autonomous weapon systems. Killer robots, effectively."
+    },
+    {
+      "chunk_id": "podcast-025",
+      "source_ref": "data/podcast_transcript.txt#chunk-025",
+      "section": "principles",
+      "score": 0.042857142857142864,
+      "excerpt": "On the other hand, the historical crime data is biased, which it almost always is. You're violating fairness by targeting specific neighborhoods over and over. So it's a direct clash. Exactly. Does the potential for safety outweigh the certainty of surveillance and bias? The guidelines don't give a yes or no."
+    },
+    {
+      "chunk_id": "podcast-024",
+      "source_ref": "data/podcast_transcript.txt#chunk-024",
+      "section": "principles",
+      "score": 0.042857142857142864,
+      "excerpt": "It's the classic dilemma. On one hand, you could argue it serves the prevention of harm principle. If the data helps police stop a crime before it happens, aren't we making society safer? But on the other hand, you're using surveillance that just smashes into respect for human autonomy. Right. On the other hand, the historical crime data is biased, which it almost always is."
+    },
+    {
+      "chunk_id": "podcast-022",
+      "source_ref": "data/podcast_transcript.txt#chunk-022",
+      "section": "principles",
+      "score": 0.042857142857142864,
+      "excerpt": "If an algorithm affects your life, decides your credit, your job, whatever, you have the right to know how it made that decision. You can't contest a decision you can't understand. Now reading through these, they all sound noble, but my first thought was, these have to conflict, don't they? Absolutely. You can't always have perfect fairness and perfect privacy and perfect safety all at once. And that is the sharpest observation you can make here."
+    }
+  ]
+}
