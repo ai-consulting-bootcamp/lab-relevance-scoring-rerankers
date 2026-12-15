@@ -1,0 +1,9 @@
+openai
+cohere
+numpy
+python-dotenv
+pypdf
+tiktoken
+langchain-text-splitters
+ipykernel
+pandas

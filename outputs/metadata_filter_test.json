@@ -1,0 +1,35 @@
+{
+  "question": "What makes AI trustworthy?",
+  "filter": {
+    "source_type": "podcast"
+  },
+  "results": [
+    {
+      "id": "podcast-c14",
+      "text": "it? If an AI is a black box that we can't explain, we can't truly trust it. We are just relying on the integrity of the people who built it. So, trustworthy AI is really about proving that the people behind the curtain have done their homework. That is the takeaway. So here's the challenge for you listening. Next time you interact with a system, a loan app, a hiring bot, a smart assistant, ask the hard questions. Is it transparent? Is there a human in the loop? Do you know why it made that decision? Don't settle for the computer said so. Demand the blueprints. Until the next deep dive, stay curious.",
+      "source": "podcast_transcript.txt",
+      "source_type": "podcast",
+      "page": null,
+      "version": "Course podcast transcript",
+      "similarity_score": 0.7181814426681492
+    },
+    {
+      "id": "podcast-c13",
+      "text": "Another major red flag is LAWS, lethal autonomous weapon systems. Killer robots, effectively. The source cites the European Parliament calling for a ban on weapons that select and engage targets without a human saying fire. The risk of an arms race. And just the moral hazard of an algorithm deciding who lives and dies? Yeah, it's just too high. It removes the weight of moral responsibility from warfare. The last risk mentioned is covert AI. This goes back to transparency. If we allow AI to blur the line between human and machine, we risk manipulation. If you think you're confiding in a sympathetic human, but it's actually a bot programmed to extract data or sell you something. That's a huge violation of trust. It is. We shouldn't be building emotional attachments to software. So, bringing this all together, we started with a bridge. We trust the bridge because of physics and laws. Can we ever get there with AI? The source argues that we need to view this as a sociotechnical system. It's not just the code. It's the code plus the humans, plus the laws, plus the environment. But there's a philosophical nugget at the end of the document that really stuck with me. It says trust is something we give to people. Right. We trust people. We rely on machines. That's the crux of it, isn't it? If an AI is a black box that we can't explain, we can't truly trust it. We are just relying on the integrity of the people who built it. So, trustworthy AI is really about proving that the people",
+      "source": "podcast_transcript.txt",
+      "source_type": "podcast",
+      "page": null,
+      "version": "Course podcast transcript",
+      "similarity_score": 0.6450721805823058
+    },
+    {
+      "id": "podcast-c2",
+      "text": "went public in April 2019. In tech years, that's practically the Stone Age. It is. We didn't have the generative AI explosion we have today, so why are we blowing the dust off this specific report? Because it's not dusty. It's the foundation. Everything we see now, like the EU AI Act, it all stands on the shoulders of this framework. It was the moment the conversation shifted from, you know, how do we make AI powerful, to how do we make AI worthy of trust? And our mission for this deep dive is to figure out how to operationalize that. We aren't just talking philosophy here. No, not at all. We're looking at how you take an abstract concept like fairness and turn it into, I don't know, Python code. We've got three pillars, four principles, and seven concrete requirements to get through. And a checklist that every developer should probably have tattooed on their arm. Okay, let's start with the big picture. The source material defines trustworthy AI as having three components. Right. And they have to exist through the entire life cycle of the system. Not just at launch. Not just at launch. From design to retirement. Think of it like a three-legged stool. The first leg is lawful. The AI has to comply with all the regulations. Which feels like a pretty low bar. Don't break the law. I mean, that should be step one for anything, right? You'd think so. But in the tech world, move fast and break things has been the mantra for a long, long time. This says, no, you have to follow the",
+      "source": "podcast_transcript.txt",
+      "source_type": "podcast",
+      "page": null,
+      "version": "Course podcast transcript",
+      "similarity_score": 0.6373561614361852
+    }
+  ]
+}
